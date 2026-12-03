@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14355b">
+  <meta name="description" content="Mengenal OPPKM Putri: profil, kepengurusan, program kerja, kegiatan, dan cerita satu periode.">
+  <title>OPPKM Putri — Bertumbuh Bersama</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --forest: #14355b;
+      --forest-2: #1d5d98;
+      --leaf: #e6eef5;
+      --cream: #f7f3e8;
+      --paper: #fffefa;
+      --gold: #e1b43e;
+      --ink: #1d2b3a;
+      --muted: #66717d;
+      --line: rgba(20, 53, 91, .15);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 var(--sans);
+    }
+    a { color: inherit; }
+    button { font: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--forest-2);
+      font-size: .73rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 23px; height: 1px; background: var(--gold); content: ""; }
+    .section { padding: 92px 0; }
+    .section-heading { max-width: 650px; margin-bottom: 38px; }
+    .section-heading h2 {
+      margin: 13px 0 12px;
+      color: var(--forest);
+      font: 500 clamp(2.15rem, 4vw, 3.25rem)/1.08 var(--serif);
+      letter-spacing: -.035em;
+    }
+    .section-heading p { max-width: 570px; margin: 0; color: var(--muted); }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 19px;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      background: var(--gold);
+      color: #17324f;
+      font-size: .87rem;
+      font-weight: 750;
+      text-decoration: none;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: #c99d2f; }
+    .button.secondary { border-color: rgba(255,255,255,.55); background: transparent; color: white; }
+    .button.secondary:hover { background: rgba(255,255,255,.1); }
+
+    .site-header {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 254, 249, .94);
+      backdrop-filter: blur(14px);
+    }
+    .nav {
+      display: flex;
+      min-height: 76px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--forest); text-decoration: none; }
+    .brand-mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--forest);
+      color: var(--gold);
+      font: 700 1rem var(--serif);
+      letter-spacing: -.04em;
+    }
+    .brand-copy { display: grid; line-height: 1.15; }
+    .brand-copy strong { font: 700 1.05rem var(--serif); letter-spacing: .02em; }
+    .brand-copy small { margin-top: 4px; color: var(--muted); font-size: .63rem; letter-spacing: .15em; }
+    .nav-links { display: flex; align-items: center; gap: clamp(14px, 2.2vw, 30px); }
+    .nav-links a {
+      color: #33475b;
+      font-size: .82rem;
+      font-weight: 650;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover { color: var(--forest-2); }
+    .nav-links .nav-contact { padding: 10px 15px; border-radius: 3px; background: var(--forest); color: white; }
+    .menu-toggle {
+      display: none;
+      width: 43px;
+      height: 43px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: transparent;
+      color: var(--forest);
+      cursor: pointer;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      min-height: 610px;
+      padding: 74px 0 82px;
+      background:
+        radial-gradient(ellipse at 87% 14%, rgba(214,173,97,.16), transparent 25%),
+        radial-gradient(ellipse at 5% 90%, rgba(220,232,215,.12), transparent 30%),
+        var(--forest);
+      color: white;
+    }
+    .hero::after {
+      position: absolute;
+      right: -120px;
+      bottom: -315px;
+      width: 690px;
+      height: 690px;
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 50%;
+      box-shadow: 0 0 0 45px rgba(255,255,255,.025), 0 0 0 90px rgba(255,255,255,.02);
+      content: "";
+      pointer-events: none;
+    }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.03fr .97fr; align-items: center; gap: 55px; }
+    .hero .eyebrow { color: #f7d982; }
+    .hero h1 {
+      max-width: 640px;
+      margin: 20px 0 19px;
+      font: 500 clamp(3.2rem, 6vw, 5.55rem)/.99 var(--serif);
+      letter-spacing: -.055em;
+    }
+    .hero h1 em { color: #f2ce6d; font-weight: 400; }
+    .hero-copy { max-width: 505px; margin: 0; color: rgba(255,255,255,.74); font-size: 1.02rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 29px; }
+    .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 39px; color: rgba(255,255,255,.68); font-size: .76rem; letter-spacing: .04em; }
+    .hero-note span { width: 28px; height: 1px; background: var(--gold); }
+    .hero-art {
+      position: relative;
+      min-height: 430px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.24);
+      background:
+        linear-gradient(160deg, transparent 38%, rgba(13,42,29,.72) 100%),
+        radial-gradient(ellipse at 70% 22%, rgba(227,199,127,.56), transparent 8%),
+        linear-gradient(138deg, #6e8970 0%, #456c51 36%, #9da782 37%, #536e52 58%, #294e38 100%);
+      box-shadow: 16px 16px 0 rgba(214,173,97,.18);
+    }
+    .hero-art::before {
+      position: absolute;
+      top: 12%;
+      right: 12%;
+      width: 180px;
+      height: 180px;
+      border: 1px solid rgba(255,255,255,.32);
+      border-radius: 50%;
+      box-shadow: 0 0 0 23px rgba(255,255,255,.045), 0 0 0 46px rgba(255,255,255,.035);
+      content: "";
+    }
+    .hero-art::after {
+      position: absolute;
+      right: -6%;
+      bottom: -20%;
+      width: 116%;
+      height: 60%;
+      border-radius: 50% 50% 0 0;
+      background: linear-gradient(170deg, rgba(225,180,62,.24), rgba(9,24,43,.76));
+      content: "";
+    }
+    .photo-label {
+      position: absolute;
+      z-index: 2;
+      right: 22px;
+      bottom: 21px;
+      left: 22px;
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .photo-label small { display: block; color: #f7d982; font-size: .68rem; letter-spacing: .15em; text-transform: uppercase; }
+    .photo-label strong { display: block; margin-top: 4px; font: 500 1.45rem var(--serif); }
+    .photo-label .photo-icon { display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; }
+
+    .intro-strip { padding: 24px 0; border-bottom: 1px solid var(--line); background: var(--cream); }
+    .intro-inner { display: flex; align-items: center; justify-content: space-between; gap: 22px; }
+    .intro-inner p { margin: 0; color: var(--forest); font: italic 1.13rem var(--serif); }
+    .intro-inner span { color: var(--muted); font-size: .77rem; letter-spacing: .1em; text-transform: uppercase; }
+
+    .profile-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 75px; align-items: start; }
+    .profile-aside { padding: 30px; background: linear-gradient(135deg, rgba(247,243,232,.86), rgba(247,243,232,.72)), url("assets/identitas-organisasi.jpeg") center 42% / cover; }
+    .profile-logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+    .profile-logo { width: 62px; height: 88px; flex: 0 0 auto; object-fit: contain; }
+    .profile-logo-copy { display: grid; line-height: 1.3; }
+    .profile-logo-copy strong { color: var(--forest); font: 500 1.2rem var(--serif); }
+    .profile-logo-copy small { margin-top: 5px; color: var(--muted); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; }
+    .profile-aside .quote-mark { color: var(--gold); font: 5rem/.8 var(--serif); }
+    .profile-aside blockquote { margin: 18px 0 20px; color: var(--forest); font: 500 1.5rem/1.35 var(--serif); }
+    .profile-aside p { margin: 0; color: var(--muted); font-size: .85rem; }
+    .profile-copy h3 { margin: 0 0 10px; color: var(--forest); font: 500 1.8rem var(--serif); }
+    .profile-copy p { margin: 0 0 20px; color: var(--muted); }
+    .vision-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
+    .vision-card { padding: 20px; border: 1px solid var(--line); }
+    .vision-card span { color: var(--gold); font: 700 .7rem var(--sans); letter-spacing: .15em; }
+    .vision-card h4 { margin: 5px 0 6px; color: var(--forest); font: 500 1.25rem var(--serif); }
+    .vision-card p { margin: 0; font-size: .84rem; }
+
+    .team { background: var(--cream); }
+    .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .team-card { min-height: 205px; padding: 23px; border: 1px solid var(--line); background: var(--paper); }
+    .team-card .team-no { color: #a6b8c8; font: 500 1.9rem var(--serif); }
+    .team-card h3 { margin: 25px 0 4px; color: var(--forest); font: 500 1.25rem var(--serif); }
+    .team-card p { margin: 0; color: var(--muted); font-size: .82rem; }
+    .team-card-photo { background: linear-gradient(135deg, rgba(247,243,232,.88), rgba(247,243,232,.76)), var(--team-photo) center 42% / cover; }
+    .team-card-photo-ketua { --team-photo: url("assets/ketua.jpg"); }
+    .team-card-photo-wakil-ketua { --team-photo: url("assets/wakil-ketua.jpeg"); }
+    .team-card-photo-sekretaris { --team-photo: url("assets/sekretaris.jpeg"); }
+    .team-card-photo-bendahara { --team-photo: url("assets/bendahara.jpeg"); }
+    .team-note { margin: 18px 0 0; color: var(--muted); font-size: .8rem; }
+    .team-bidang { margin-top: 40px; }
+    .team-bidang h3 { margin: 0 0 8px; color: var(--forest); font: 500 1.8rem var(--serif); }
+    .team-bidang > p { margin: 0 0 20px; color: var(--muted); font-size: .88rem; }
+    .bidang-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .bidang-card { min-height: 145px; padding: 18px; border: 1px solid var(--line); background: var(--paper); }
+    .bidang-card-photo { background: linear-gradient(135deg, rgba(247,243,232,.88), rgba(247,243,232,.76)), var(--bidang-photo) center 42% / cover; }
+    .bidang-card-photo-jamaah { --bidang-photo: url("assets/bidang-jamaah.jpeg"); }
+    .bidang-card-photo-diniyah { --bidang-photo: url("assets/bidang-diniyah.jpeg"); }
+    .bidang-card-photo-bahasa { --bidang-photo: url("assets/bidang-bahasa.jpeg"); }
+    .bidang-card-photo-muhadloroh { --bidang-photo: url("assets/bidang-muhadloroh.jpeg"); }
+    .bidang-card-photo-perpustakaan { --bidang-photo: url("assets/bidang-perpustakaan.jpeg"); }
+    .bidang-card-photo-dakwah { --bidang-photo: url("assets/bidang-dakwah.jpeg"); }
+    .bidang-card-photo-belajar { --bidang-photo: url("assets/bidang-belajar.jpeg"); }
+    .bidang-card-photo-keputrian { --bidang-photo: url("assets/bidang-keputrian.jpeg"); }
+    .bidang-card-photo-keamanan { --bidang-photo: url("assets/bidang-keamanan.jpeg"); }
+    .bidang-card-photo-kesehatan { --bidang-photo: url("assets/bidang-kesehatan.jpeg"); }
+    .bidang-card-photo-kebersihan { --bidang-photo: url("assets/bidang-kebersihan.jpeg"); }
+    .bidang-card-photo-laundry { --bidang-photo: url("assets/bidang-laundry.jpeg"); }
+    .bidang-card-photo-perlengkapan { --bidang-photo: url("assets/bidang-perlengkapan.jpeg"); }
+    .bidang-card-photo-kesenian { --bidang-photo: url("assets/bidang-kesenian.jpeg"); }
+    .bidang-card-photo-olahraga { --bidang-photo: url("assets/bidang-olahraga.jpeg"); }
+    .bidang-card-photo-kantin { --bidang-photo: url("assets/bidang-kantin.jpeg"); }
+    .bidang-card-photo-dapur { --bidang-photo: url("assets/bidang-dapur.jpeg"); }
+    .bidang-card-photo-penerimaan-tamu { --bidang-photo: url("assets/bidang-penerimaan-tamu.jpeg"); }
+    .bidang-card-photo-infokom { --bidang-photo: url("assets/bidang-infokom.jpeg"); }
+    .bidang-card h4 { margin: 0 0 9px; color: var(--forest); font: 500 1.14rem/1.2 var(--serif); }
+    .bidang-card p { margin: 0; color: var(--muted); font-size: .82rem; line-height: 1.55; }
+
+    .program-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; }
+    .featured-program {
+      position: relative;
+      display: flex;
+      min-height: 310px;
+      flex-direction: column;
+      justify-content: end;
+      overflow: hidden;
+      padding: 32px;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(214,173,97,.72) 0 6%, transparent 6.5%),
+        linear-gradient(145deg, #66846b, #214a34 72%);
+      color: white;
+    }
+    .featured-program::before, .featured-program::after {
+      position: absolute;
+      top: -25%;
+      right: -4%;
+      width: 260px;
+      height: 260px;
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 50%;
+      content: "";
+    }
+    .featured-program::after { top: -18%; right: 3%; width: 205px; height: 205px; }
+    .featured-program > * { position: relative; z-index: 1; }
+    .featured-program .tag { color: #f7d982; font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .featured-program h3 { max-width: 440px; margin: 8px 0; font: 500 2.4rem/1.12 var(--serif); }
+    .featured-program p { max-width: 440px; margin: 0; color: rgba(255,255,255,.77); font-size: .9rem; }
+    .routine-list { display: grid; gap: 12px; }
+    .routine-card { display: flex; align-items: center; gap: 17px; padding: 20px; border: 1px solid var(--line); }
+    .routine-icon { display: grid; width: 43px; height: 43px; flex: 0 0 43px; place-items: center; border-radius: 50%; background: var(--leaf); color: var(--forest); font: 700 .75rem var(--serif); }
+    .routine-card h3 { margin: 0 0 3px; color: var(--forest); font: 500 1.14rem var(--serif); }
+    .routine-card p { margin: 0; color: var(--muted); font-size: .78rem; }
+
+    .activities { background: var(--forest); color: white; }
+    .activities .eyebrow { color: #f7d982; }
+    .activities .section-heading h2 { color: white; }
+    .activities .section-heading p { color: rgba(255,255,255,.7); }
+    .activity-grid { display: grid; grid-template-columns: 1.2fr .8fr .8fr; grid-template-rows: 190px 190px; gap: 14px; }
+    .activity-card {
+      position: relative;
+      display: flex;
+      overflow: hidden;
+      align-items: end;
+      padding: 20px;
+      background: linear-gradient(145deg, #6d8b6d, #284b35);
+    }
+    .activity-card:nth-child(1) { grid-row: span 2; background: radial-gradient(circle at 76% 18%, rgba(214,173,97,.72) 0 7%, transparent 7.5%), linear-gradient(150deg,#8a9b79,#275039 73%); }
+    .activity-card:nth-child(2) { background: linear-gradient(145deg,#8a9270,#3e6747); }
+    .activity-card:nth-child(3) { background: linear-gradient(145deg,#b99f6b,#46634a); }
+    .activity-card:nth-child(4) { background: linear-gradient(145deg,#5d806a,#1e4732); }
+    .activity-card:nth-child(5) { background: linear-gradient(145deg,#829077,#375742); }
+    .activity-photo { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    .activity-card::before { position: absolute; z-index: 1; inset: 0; background: linear-gradient(0deg,rgba(20,12,13,.83),transparent 74%); content: ""; }
+    .activity-card::after {
+      position: absolute;
+      top: -36px;
+      right: -23px;
+      width: 140px;
+      height: 140px;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 50%;
+      box-shadow: 0 0 0 15px rgba(255,255,255,.035);
+      content: "";
+    }
+    .activity-card span { position: relative; z-index: 2; font: 500 1.3rem var(--serif); }
+    .activity-footnote { margin: 20px 0 0; color: rgba(255,255,255,.63); font-size: .8rem; }
+
+    .interview-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 65px; align-items: start; }
+    .interview-intro { position: sticky; top: 110px; }
+    .interview-intro h2 { margin: 13px 0; color: var(--forest); font: 500 clamp(2.2rem, 4vw, 3rem)/1.08 var(--serif); letter-spacing: -.035em; }
+    .interview-intro p { margin: 0; color: var(--muted); }
+    .interview-list { border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); }
+    summary {
+      position: relative;
+      padding: 18px 38px 18px 0;
+      color: var(--forest);
+      font-weight: 700;
+      font-size: .94rem;
+      list-style: none;
+      cursor: pointer;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { position: absolute; top: 17px; right: 4px; color: #b38a2d; font-size: 1.25rem; content: "+"; }
+    details[open] summary::after { content: "−"; }
+    details p { margin: -2px 0 19px; padding-right: 28px; color: var(--muted); font-size: .88rem; }
+
+    .contact { padding: 70px 0; background: var(--cream); }
+    .contact-panel { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 35px; padding: 38px; border: 1px solid var(--line); background: var(--paper); }
+    .contact-panel h2 { margin: 10px 0; color: var(--forest); font: 500 clamp(2rem, 4vw, 3rem)/1.08 var(--serif); }
+    .contact-panel p { margin: 0; color: var(--muted); }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .contact-links a { display: inline-flex; min-height: 44px; align-items: center; padding: 0 15px; border: 1px solid var(--line); color: var(--forest); font-size: .8rem; font-weight: 700; text-decoration: none; }
+    .contact-links a:hover { background: var(--leaf); }
+    footer { padding: 25px 0; background: #102b4b; color: rgba(255,255,255,.72); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: .76rem; }
+    .footer-inner strong { color: white; font-family: var(--serif); font-size: 1rem; }
+
+    @media (max-width: 900px) {
+      .nav-links { gap: 13px; }
+      .nav-links a { font-size: .76rem; }
+      .hero-grid { gap: 32px; }
+      .hero-art { min-height: 370px; }
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
+      .bidang-grid { grid-template-columns: repeat(3, 1fr); }
+      .profile-grid, .interview-grid { gap: 38px; }
+    }
+    @media (max-width: 700px) {
+      html { scroll-padding-top: 70px; }
+      .wrap { width: min(100% - 36px, 520px); }
+      .section { padding: 69px 0; }
+      .nav { min-height: 68px; }
+      .menu-toggle { display: grid; place-items: center; }
+      .nav-links {
+        position: absolute;
+        top: 67px;
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 18px 16px;
+        border-bottom: 1px solid var(--line);
+        background: var(--paper);
+      }
+      .nav-links.open { display: grid; }
+      .nav-links a { padding: 12px 4px; font-size: .9rem; }
+      .nav-links .nav-contact { margin-top: 5px; padding: 11px 14px; text-align: center; }
+      .hero { min-height: auto; padding: 57px 0 62px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .hero h1 { max-width: 520px; font-size: clamp(3rem, 15vw, 4.65rem); }
+      .hero-art { min-height: 300px; margin-right: 8px; }
+      .intro-inner { align-items: start; flex-direction: column; gap: 6px; }
+      .profile-grid, .program-grid, .interview-grid { grid-template-columns: 1fr; gap: 25px; }
+      .profile-aside { padding: 24px; }
+      .interview-intro { position: static; }
+      .featured-program { min-height: 280px; }
+      .activity-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 220px 155px 155px; }
+      .activity-card:nth-child(1) { grid-row: span 2; }
+      .activity-card:nth-child(5) { grid-column: span 2; }
+      .contact-panel { grid-template-columns: 1fr; padding: 26px; }
+      .footer-inner { align-items: start; flex-direction: column; }
+    }
+    @media (max-width: 420px) {
+      .vision-grid { grid-template-columns: 1fr; }
+      .team-grid { grid-template-columns: 1fr 1fr; gap: 9px; }
+      .team-card { min-height: 175px; padding: 17px; }
+      .team-card h3 { margin-top: 18px; font-size: 1.12rem; }
+      .bidang-grid { grid-template-columns: repeat(2, 1fr); gap: 9px; }
+      .bidang-card { min-height: 0; padding: 13px; }
+      .bidang-card h4 { font-size: 1rem; }
+      .bidang-card p { font-size: .78rem; }
+      .activity-grid { grid-template-rows: 190px 140px 140px; gap: 9px; }
+      .activity-card { padding: 14px; }
+      .activity-card span { font-size: 1.1rem; }
+      .hero-actions { align-items: stretch; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+
+    .site-header { border: 0; background: white; }
+    .masthead { background: #102b4b; color: white; }
+    .masthead-inner { display: flex; min-height: 84px; align-items: center; justify-content: space-between; gap: 24px; }
+    .masthead .brand { color: white; }
+    .masthead .brand-mark { display: block; width: 48px; height: 62px; flex: 0 0 48px; border-radius: 0; background: transparent; object-fit: contain; }
+    .masthead .brand-copy small { color: rgba(255,255,255,.7); }
+    .header-meta { display: flex; align-items: center; gap: 23px; color: rgba(255,255,255,.8); font-size: .75rem; }
+    .header-meta a { color: white; font-weight: 650; text-decoration: none; }
+    .header-meta a:hover { color: #f7d982; }
+    .nav-band { background: #1d5d98; }
+    .nav { min-height: 54px; }
+    .nav-links a { color: white; }
+    .nav-links a:hover { color: #ffe49a; }
+    .nav-links .nav-contact { border: 1px solid rgba(255,255,255,.55); background: transparent; color: white; }
+    .nav-links .nav-contact:hover { background: rgba(255,255,255,.13); }
+    .menu-toggle { border-color: rgba(255,255,255,.5); color: white; }
+    .hero { min-height: 590px; padding: 0; background: #102b4b; }
+    .hero-grid { position: static; min-height: 590px; grid-template-columns: 1fr; gap: 0; }
+    .hero-grid > div:first-child { position: relative; z-index: 2; max-width: 760px; padding: 76px 0 80px; }
+    .hero-art { position: absolute; z-index: 0; inset: 0; min-height: 0; border: 0; background: #102b4b; box-shadow: none; }
+    .hero-photo { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 54%; }
+    .hero-art::before { position: absolute; z-index: 1; inset: 0; width: auto; height: auto; border: 0; border-radius: 0; background: linear-gradient(90deg, rgba(9,31,56,.82) 0%, rgba(9,31,56,.54) 44%, rgba(9,31,56,.08) 100%), linear-gradient(0deg, rgba(9,31,56,.3), transparent 60%); box-shadow: none; content: ""; }
+    .hero-art::after { display: none; }
+    .photo-label { right: 30px; bottom: 28px; left: auto; }
+    .photo-label .photo-icon { display: none; }
+    .button { color: #17324f; }
+    .featured-program { background: radial-gradient(circle at 82% 18%, rgba(225,180,62,.7) 0 6%, transparent 6.5%), linear-gradient(145deg, #336e9f, #102b4b 72%); }
+    .activities { background: #102b4b; }
+    .activity-card:nth-child(1) { background: radial-gradient(circle at 76% 18%, rgba(225,180,62,.72) 0 7%, transparent 7.5%), linear-gradient(150deg,#3b7dad,#12365b 73%); }
+    .activity-card:nth-child(2) { background: linear-gradient(145deg,#5284a8,#1b4164); }
+    .activity-card:nth-child(3) { background: linear-gradient(145deg,#c59d4a,#345d7e); }
+    .activity-card:nth-child(4) { background: linear-gradient(145deg,#3d76a0,#14355b); }
+    .activity-card:nth-child(5) { background: linear-gradient(145deg,#6c91aa,#21476b); }
+    .activity-card::before { background: linear-gradient(0deg,rgba(9,31,56,.83),transparent 74%); }
+    footer { background: #0c2340; }
+
+    @media (max-width: 700px) {
+      .masthead-inner { min-height: 72px; }
+      .header-meta { gap: 12px; font-size: .7rem; }
+      .header-meta span { display: none; }
+      .nav { min-height: 52px; }
+      .nav-links { top: 52px; }
+      .nav-links a { color: var(--forest); }
+      .nav-links .nav-contact { border-color: var(--line); color: var(--forest); }
+      .menu-toggle { color: white; }
+      .hero { min-height: 550px; padding: 0; }
+      .hero-grid { min-height: 550px; grid-template-columns: 1fr; gap: 0; }
+      .hero-grid > div:first-child { padding: 65px 0 100px; }
+      .hero-art { min-height: 0; margin: 0; }
+      .photo-label { right: 18px; bottom: 18px; }
+      .photo-label strong { font-size: 1.1rem; }
+    }
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead">
+      <div class="masthead-inner wrap">
+        <a class="brand" href="#beranda" aria-label="OPPKM Putri, ke beranda">
+          <img class="brand-mark" src="assets/logo-oppkm.png" alt="">
+          <span class="brand-copy"><strong>OPPKM Putri</strong><small>MASA BAKTI 2026</small></span>
+        </a>
+        <div class="header-meta">
+          <span>Organisasi santriwati · Bertumbuh bersama</span>
+          <a href="https://www.instagram.com/oppkmputrikarangasem/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://wa.me/6282110667723" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-band">
+      <nav class="nav wrap" aria-label="Navigasi utama">
+        <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+        <div class="nav-links" id="nav-links">
+          <a href="#beranda">Beranda</a>
+          <a href="#profil">Profil</a>
+          <a href="#kepengurusan">Kepengurusan</a>
+          <a href="#program">Program Kerja</a>
+          <a href="#kegiatan">Kegiatan</a>
+          <a href="#cerita">Cerita Ketua</a>
+          <a class="nav-contact" href="#kontak">Kontak</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-grid wrap">
+        <div>
+          <span class="eyebrow">Organisasi santriwati</span>
+          <h1>Berproses,<br>bertumbuh,<br><em>berdampak.</em></h1>
+          <p class="hero-copy">Ruang untuk belajar memimpin, menguatkan kebersamaan, dan menghadirkan perubahan baik di lingkungan pondok.</p>
+          <div class="hero-actions">
+            <a class="button" href="#profil">Kenali OPPKM <span aria-hidden="true">→</span></a>
+            <a class="button secondary" href="#kegiatan">Lihat kegiatan</a>
+          </div>
+          <div class="hero-note"><span></span> Satu periode, banyak cerita dan pembelajaran</div>
+        </div>
+        <div class="hero-art">
+          <img class="hero-photo" src="assets/hero-oppkm.png" alt="Pengurus OPPKM Putri berfoto bersama saat pelantikan dan serah terima jabatan masa bakti 2026" fetchpriority="high">
+          <div class="photo-label">
+            <div><small>Pelantikan &amp; Serah Terima</small><strong>OPPKM Putri</strong></div>
+            <span class="photo-icon" aria-hidden="true">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="intro-strip">
+      <div class="intro-inner wrap">
+        <p>“Menjadi cahaya perubahan, terus berinovasi, dan tumbuh bersama.”</p>
+        <span>Semangat masa bakti 2026</span>
+      </div>
+    </div>
+
+    <section class="section" id="profil">
+      <div class="profile-grid wrap">
+        <aside class="profile-aside">
+          <div class="profile-logo-row">
+            <img class="profile-logo" src="assets/logo-oppkm.png" alt="Logo resmi OPPKM">
+            <span class="profile-logo-copy"><strong>Identitas organisasi</strong><small>OPPKM Putri</small></span>
+          </div>
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <blockquote>Organisasi adalah tempat untuk belajar bertanggung jawab, saling mendukung, dan memberi teladan.</blockquote>
+          <p>Nilai yang tumbuh dalam perjalanan OPPKM Putri.</p>
+        </aside>
+        <div class="profile-copy">
+          <span class="eyebrow">Mengenal organisasi</span>
+          <h3>Tumbuh melalui pengabdian</h3>
+          <p>OPPKM Putri menjadi ruang bagi santriwati untuk berkontribusi, mengembangkan potensi, dan bekerja bersama demi kehidupan pondok yang lebih baik.</p>
+          <p>Melalui kepengurusan dan program yang dijalankan bersama, setiap anggota belajar mengelola amanah, menyampaikan gagasan, dan menyelesaikan tantangan.</p>
+          <div class="vision-grid">
+            <article class="vision-card">
+              <span>01 / VISI</span>
+              <h4>Menjadi cahaya perubahan</h4>
+              <p>Menghadirkan organisasi yang berprogres, berinovasi, dan memberi dampak positif.</p>
+            </article>
+            <article class="vision-card">
+              <span>02 / MISI</span>
+              <h4>Bertumbuh bersama</h4>
+              <p>Meningkatkan kualitas kerja, potensi anggota, dan kebersamaan dalam menjalankan program.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section team" id="kepengurusan">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">Orang-orang di balik gerak</span>
+          <h2>Kepengurusan</h2>
+          <p>Setiap amanah saling melengkapi untuk menggerakkan organisasi dan program kerja.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card team-card-photo team-card-photo-ketua"><h3>Ketua</h3><p>Memimpin, mengoordinasikan, mengarahkan, dan bertanggung jawab atas seluruh pelaksanaan kepengurusan.</p></article>
+          <article class="team-card team-card-photo team-card-photo-wakil-ketua"><h3>Wakil Ketua</h3><p>Membantu ketua, mengawasi pelaksanaan tugas bidang, dan menggantikan ketua ketika berhalangan.</p></article>
+          <article class="team-card team-card-photo team-card-photo-sekretaris"><h3>Sekretaris</h3><p>Mengelola seluruh administrasi, pendataan, surat-menyurat, dan laporan kepengurusan.</p></article>
+          <article class="team-card team-card-photo team-card-photo-bendahara"><h3>Bendahara</h3><p>Mengelola, mencatat, dan mempertanggungjawabkan seluruh keuangan kepengurusan.</p></article>
+        </div>
+        <div class="team-bidang">
+          <h3>19 Bidang Organisasi</h3>
+          <p>Setiap bidang memiliki fokus tugas tersendiri dalam mendukung ketertiban, pelayanan, dan pengembangan santriwati.</p>
+          <div class="bidang-grid" aria-label="19 kolom bidang organisasi">
+            <article class="bidang-card bidang-card-photo bidang-card-photo-jamaah"><h4>Jama'ah</h4><p>Menertibkan pelaksanaan ibadah dan kegiatan berjamaah santriwati.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-diniyah"><h4>Diniyah</h4><p>Menertibkan pelaksanaan kegiatan diniyah santriwati.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-bahasa"><h4>Bahasa</h4><p>Menertibkan penggunaan bahasa resmi pondok dalam kehidupan sehari-hari.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-muhadloroh"><h4>Muhadloroh</h4><p>Membentuk karakter dan meningkatkan kemampuan public speaking santriwati.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-perpustakaan"><h4>Perpustakaan</h4><p>Meningkatkan minat baca dan budaya literasi santriwati.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-dakwah"><h4>Dakwah</h4><p>Menertibkan dan mengembangkan kegiatan halaqah serta dakwah santriwati.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-belajar"><h4>Belajar</h4><p>Menertibkan dan meningkatkan kedisiplinan santriwati dalam kegiatan belajar.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-keputrian"><h4>Keputrian</h4><p>Membina dan menertibkan adab, perilaku, serta tata cara berpakaian santriwati.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-keamanan"><h4>Keamanan</h4><p>Menjaga ketertiban, kedisiplinan, keamanan, dan kepatuhan santriwati terhadap peraturan pondok.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-kesehatan"><h4>Kesehatan</h4><p>Menjaga dan meningkatkan kesehatan serta kebersihan diri santriwati melalui pelayanan dan edukasi kesehatan.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-kebersihan"><h4>Kebersihan</h4><p>Menjaga kebersihan dan kerapian lingkungan pondok serta membiasakan pola hidup bersih.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-laundry"><h4>Laundry</h4><p>Mengatur dan menertibkan pelayanan pencucian serta pengelolaan pakaian santriwati.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-perlengkapan"><h4>Perlengkapan</h4><p>Mengelola, menjaga, dan mendistribusikan perlengkapan serta inventaris pondok.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-kesenian"><h4>Kesenian</h4><p>Mengembangkan kreativitas, bakat, dan keterampilan santriwati dalam bidang seni.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-olahraga"><h4>Olahraga</h4><p>Mengembangkan minat, bakat, dan kebugaran jasmani santriwati melalui kegiatan olahraga.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-kantin"><h4>Kantin</h4><p>Mengelola dan menertibkan kegiatan pelayanan serta kebutuhan konsumsi santriwati di kantin.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-dapur"><h4>Dapur</h4><p>Mengatur dan mengawasi pengelolaan makanan serta kebersihan dapur pondok.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-penerimaan-tamu"><h4>Penerimaan Tamu</h4><p>Mengatur dan menertibkan pelayanan serta penyambutan tamu yang berkunjung ke pondok.</p></article>
+            <article class="bidang-card bidang-card-photo bidang-card-photo-infokom"><h4>Infokom</h4><p>Mengelola penyampaian informasi, dokumentasi, publikasi, dan komunikasi kegiatan pondok.</p></article>
+          </div>
+        </div>
+        <p class="team-note">Nama pengurus inti dapat ditambahkan setelah data lengkap tersedia.</p>
+      </div>
+    </section>
+
+    <section class="section" id="program">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">Rencana yang menjadi gerakan</span>
+          <h2>Program kerja</h2>
+          <p>Program dijalankan dengan konsisten dan bersama-sama. Pada periode ini, ada inovasi yang menjadi perhatian khusus.</p>
+        </div>
+        <div class="program-grid">
+          <article class="featured-program">
+            <span class="tag">Program unggulan · inovasi periode ini</span>
+            <h3>Kamisan &amp; pelayanan kantor OPPK</h3>
+            <p>Dua program yang dikembangkan pada masa bakti ini untuk menghadirkan kegiatan dan pelayanan yang lebih dekat dengan santriwati.</p>
+          </article>
+          <div class="routine-list">
+            <article class="routine-card"><span class="routine-icon">H</span><div><h3>Program harian</h3><p>Sholat berjamaah, pengajian, halaqah, dan belajar.</p></div></article>
+            <article class="routine-card"><span class="routine-icon">M</span><div><h3>Program mingguan</h3><p>Kamisan, muhadatsah, nisa’iyah, jalan pagi, dan senam.</p></div></article>
+            <article class="routine-card"><span class="routine-icon">T</span><div><h3>Program tahunan</h3><p>Agenda organisasi dan kegiatan besar sesuai kalender pondok.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section activities" id="kegiatan">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">Catatan satu periode</span>
+          <h2>Kegiatan &amp; kebersamaan</h2>
+          <p>Dari rutinitas harian hingga agenda besar, setiap kegiatan menjadi bagian dari perjalanan bersama.</p>
+        </div>
+        <div class="activity-grid" aria-label="Kategori kegiatan OPPKM Putri">
+          <article class="activity-card"><img class="activity-photo" src="assets/kegiatan-belajar-ibadah.jpeg" alt="Santriwati berfoto bersama dalam pelatihan manajemen" loading="lazy"><span>Belajar &amp; ibadah</span></article>
+          <article class="activity-card"><img class="activity-photo" src="assets/agenda-pondok.png" alt="Santriwati mengikuti kegiatan muhadloroh di aula" loading="lazy"><span>Muhadloroh</span></article>
+          <article class="activity-card"><img class="activity-photo" src="assets/ekstrakurikuler-panahan.png" alt="Santriwati mengikuti ekstrakurikuler panahan" loading="lazy"><span>Ekstrakurikuler</span></article>
+          <article class="activity-card"><img class="activity-photo" src="assets/agenda-pondok-tacco.jpeg" alt="Dokumentasi kegiatan TACCO bersama santriwati di aula" loading="lazy"><span>Agenda pondok</span></article>
+          <article class="activity-card"><img class="activity-photo" src="assets/kebersamaan-santriwati.jpeg" alt="Santriwati berkumpul dan berfoto bersama" loading="lazy"><span>Kebersamaan santriwati</span></article>
+        </div>
+        <p class="activity-footnote">Kegiatan lain yang pernah dilaksanakan: pelantikan mudabbiroh, rakerpim, muhadatsah, KIF, takbir keliling, TACCO, Arunika Nusantara, QUELTA, Security Cadre, LPJ, dan lainnya.</p>
+      </div>
+    </section>
+
+    <section class="section" id="cerita">
+      <div class="interview-grid wrap">
+        <div class="interview-intro">
+          <span class="eyebrow">Suara ketua</span>
+          <h2>Cerita di balik satu periode</h2>
+          <p>Refleksi Ketua OPPKM Putri tentang tanggung jawab, tantangan, pencapaian, dan harapan untuk kepengurusan berikutnya.</p>
+        </div>
+        <div class="interview-list">
+          <details><summary>Apa tanggung jawab utama seorang Ketua OPPKM Putri?</summary><p>Mengkoordinir dan mengawasi program kerja serta kinerja anggota, memotivasi dan memengaruhi dengan cara yang baik, serta memberi teladan kepada anggota maupun santriwati.</p></details>
+          <details><summary>Apa program unggulan periode ini?</summary><p>Program unggulan rutin ada setiap tahun. Pada periode ini, ada dua inovasi, yaitu Kamisan dan pelayanan kantor OPPK.</p></details>
+          <details><summary>Bagaimana program kerja dilaksanakan?</summary><p>Program dilaksanakan secara konsisten dan bersama-sama.</p></details>
+          <details><summary>Apakah seluruh program kerja sudah terlaksana?</summary><p>Menurut Ketua, seluruh program kerja telah terlaksana dengan baik.</p></details>
+          <details><summary>Apa kendala yang sering dihadapi?</summary><p>Kendala yang dihadapi antara lain miskomunikasi dengan ketua unit pondok dan bentrokan jadwal antara kegiatan OPPK dengan kegiatan pondok.</p></details>
+          <details><summary>Bagaimana pengurus mengatasi kendala?</summary><p>Permasalahan dimusyawarahkan bersama dan ditangani dengan strategi pemecahan masalah.</p></details>
+          <details><summary>Kegiatan apa saja yang pernah dilaksanakan?</summary><p>Di antaranya sholat berjamaah, pengajian, pelantikan mudabbiroh, rakerpim, muhadloroh firqoh dan akbar, Kamisan, muhadatsah, nisa’iyah, halaqah, belajar, jalan pagi dan senam, ekstrakurikuler badminton, qiro’ah dan merajut, KIF, takbir keliling, TACCO, Arunika Nusantara, QUELTA, Security Cadre, LPJ, serta kegiatan lainnya.</p></details>
+          <details><summary>Kegiatan apa yang paling berkesan?</summary><p>Semua kegiatan berkesan tanpa terkecuali.</p></details>
+          <details><summary>Apa kegiatan rutin yang perlu diketahui santriwati?</summary><p>Sholat berjamaah, pengajian, halaqah, belajar, muhadatsah, nisa’iyah, Kamisan, jalan pagi, dan senam.</p></details>
+          <details><summary>Apa pencapaian terbesar kepengurusan saat ini?</summary><p>Menjadi cahaya perubahan, mampu berinovasi, dan meningkatkan kualitas kerja dari periode sebelumnya. Ketua juga menyampaikan apresiasi atas latar belakang aula terbaik dari Kabag Pendidikan dan potensi staf yang berkembang.</p></details>
+          <details><summary>Apa yang masih perlu diperbaiki?</summary><p>Pengurus berharap sistem pondok dapat terus dievaluasi agar semakin relevan dengan kebutuhan dan perkembangan santriwati.</p></details>
+          <details><summary>Apa harapan Ketua untuk OPPKM ke depannya?</summary><p>Semoga OPPKM masa bakti 2026 menjadi periode yang berkesan karena kebaikan dan progresnya.</p></details>
+          <details><summary>Apa pesan untuk pengurus berikutnya?</summary><p>Evaluasi hal-hal yang masih kurang, pertahankan dan tingkatkan hal-hal baik, serta terus berprogres. Semoga periode selanjutnya dapat menyamai bahkan melampaui capaian OPPKM masa bakti 2026.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="kontak">
+      <div class="contact-panel wrap">
+        <div>
+          <span class="eyebrow">Terhubung dengan kami</span>
+          <h2>Kontak &amp; media sosial</h2>
+          <p>Ikuti kabar terbaru OPPKM Putri atau hubungi contact person melalui WhatsApp.</p>
+        </div>
+        <div class="contact-links">
+          <a href="https://www.instagram.com/oppkmputrikarangasem/" target="_blank" rel="noopener noreferrer" aria-label="Instagram resmi OPPKM Putri">Instagram resmi</a>
+          <a href="https://wa.me/6282110667723" target="_blank" rel="noopener noreferrer" aria-label="Hubungi contact person melalui WhatsApp">WhatsApp · +62 821-1066-7723</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner wrap">
+      <strong>OPPKM Putri</strong>
+      <span>Konsep website · Masa Bakti 2026</span>
+      <span>Belajar memimpin, bertumbuh bersama.</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isOpen));
+      menuButton.setAttribute("aria-label", isOpen ? "Buka menu" : "Tutup menu");
+      navLinks.classList.toggle("open", !isOpen);
+    });
+
+    navLinks.addEventListener("click", (event) => {
+      if (event.target instanceof HTMLAnchorElement) {
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Buka menu");
+        navLinks.classList.remove("open");
+      }
+    });
+  </script>
+</body>
+</html>
